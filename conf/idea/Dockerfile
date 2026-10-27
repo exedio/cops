@@ -9,7 +9,7 @@ RUN \
 	(echo "${IDEA_SHA256}  /tmp/ideaIC.tar.gz" | sha256sum -c -)
 
 
-FROM debian:bullseye-20220418
+FROM debian:bookworm-20261020
 
 ARG JDK
 RUN \

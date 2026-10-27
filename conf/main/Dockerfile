@@ -1,4 +1,4 @@
-FROM debian:bullseye-20220418
+FROM debian:bookworm-20261020
 
 ARG JDK
 RUN \
