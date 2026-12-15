@@ -16,13 +16,13 @@
 		<!-- For cops: needs useBodyEncodingForURI, otherwise special character are
 				corrupted when using GET-after-POST forms -->
 		<Connector
-				port="@PORT_HTTP@" maxHttpHeaderSize="8192"
+				address="127.0.0.1" port="@PORT_HTTP@" maxHttpHeaderSize="8192"
 				maxThreads="150" minSpareThreads="25" maxSpareThreads="75"
 				enableLookups="false" redirectPort="@PORT_HTTPS@" acceptCount="100"
 				useBodyEncodingForURI="true"
 				connectionTimeout="20000" disableUploadTimeout="true" />
 		<Connector
-				port="@PORT_HTTPS@" SSLEnabled="true"
+				address="127.0.0.1" port="@PORT_HTTPS@" SSLEnabled="true"
 				maxThreads="150" scheme="https" secure="true"
 				keystoreFile="conf/keystore"
 				useBodyEncodingForURI="true"
